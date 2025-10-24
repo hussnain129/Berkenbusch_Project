@@ -1,0 +1,101 @@
+<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="71.349092">
+<testsuite name="surveyManagement.spec.ts" timestamp="2025-10-21T12:18:25.298Z" hostname="chromium" tests="1" failures="1" skipped="0" time="64.975" errors="0">
+<testcase name="Survey Management Tests › should add a Driver" classname="surveyManagement.spec.ts" time="64.975">
+<failure message="surveyManagement.spec.ts:18:10 should add a Driver" type="FAILURE">
+<![CDATA[  [chromium] › surveyManagement.spec.ts:18:10 › Survey Management Tests › should add a Driver ──────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected string: "https://gisfrontend.outscalers.com/dashboard/surveys"
+    Received string: "https://staging.gisfrontend.outscalers.com/dashboard"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        9 × unexpected value "https://staging.gisfrontend.outscalers.com/dashboard"
+
+
+      19 |         const surveyPage = new SurveyManagementPage(page);
+      20 |         await surveyPage.navigateToUSurveyManagement;
+    > 21 |         await expect(page).toHaveURL('https://gisfrontend.outscalers.com/dashboard/surveys');
+         |                            ^
+      22 |         await page.pause();
+      23 |     });
+      24 |
+        at C:\Users\LENOVO\Desktop\Berkenbusch Automation\tests\surveyManagement.spec.ts:21:28
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\reports\current\test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\reports\current\test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\reports\current\test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected string: "https://gisfrontend.outscalers.com/dashboard/surveys"
+    Received string: "https://staging.gisfrontend.outscalers.com/dashboard"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        9 × unexpected value "https://staging.gisfrontend.outscalers.com/dashboard"
+
+
+      19 |         const surveyPage = new SurveyManagementPage(page);
+      20 |         await surveyPage.navigateToUSurveyManagement;
+    > 21 |         await expect(page).toHaveURL('https://gisfrontend.outscalers.com/dashboard/surveys');
+         |                            ^
+      22 |         await page.pause();
+      23 |     });
+      24 |
+        at C:\Users\LENOVO\Desktop\Berkenbusch Automation\tests\surveyManagement.spec.ts:21:28
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\reports\current\test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\reports\current\test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\reports\current\test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\reports\current\test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\reports\current\test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[17:18:27 [[32minfo[39m] [CommonUtils]: STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login 
+17:18:53 [[32minfo[39m] [CommonUtils]: STEP: Waiting for page to load 
+
+[[ATTACHMENT|test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\error-context.md]]
+17:19:04 [[32minfo[39m] [CommonUtils]: STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login 
+17:19:26 [[32minfo[39m] [CommonUtils]: STEP: Waiting for page to load 
+
+[[ATTACHMENT|test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\video.webm]]
+
+[[ATTACHMENT|test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\error-context.md]]
+
+[[ATTACHMENT|test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

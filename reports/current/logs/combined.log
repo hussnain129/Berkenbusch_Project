@@ -1,0 +1,12 @@
+{"context":"CommonUtils","level":"info","message":"STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login","timestamp":"2025-10-24 15:36:58"}
+{"context":"CommonUtils","level":"info","message":"STEP: Waiting for page to load","timestamp":"2025-10-24 15:36:59"}
+{"context":"CommonUtils","error":{"name":"Error"},"level":"warn","message":"Click attempt 1 failed, retrying...","selector":"//span[normalize-space()=\"Survey Management\"]","timestamp":"2025-10-24 15:37:02"}
+{"context":"CommonUtils","error":{"name":"Error"},"level":"warn","message":"Click attempt 2 failed, retrying...","selector":"//span[normalize-space()=\"Survey Management\"]","timestamp":"2025-10-24 15:37:03"}
+{"context":"CommonUtils","level":"info","message":"STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login","timestamp":"2025-10-24 15:37:07"}
+{"context":"CommonUtils","level":"info","message":"STEP: Waiting for page to load","timestamp":"2025-10-24 15:37:08"}
+{"context":"CommonUtils","error":{"name":"Error"},"level":"warn","message":"Click attempt 1 failed, retrying...","selector":"//span[normalize-space()=\"Survey Management\"]","timestamp":"2025-10-24 15:37:11"}
+{"context":"CommonUtils","error":{"name":"Error"},"level":"warn","message":"Click attempt 2 failed, retrying...","selector":"//span[normalize-space()=\"Survey Management\"]","timestamp":"2025-10-24 15:37:12"}
+{"context":"GlobalTeardown","level":"info","message":"Starting global teardown...","timestamp":"2025-10-24 15:37:15"}
+{"context":"ReportManager","level":"info","message":"Generated test summary report","timestamp":"2025-10-24 15:37:16"}
+{"archivedReports":4,"context":"GlobalTeardown","currentReports":2,"lastArchiveDate":"test-run-2025-10-24T10-36-56-040Z","level":"info","message":"Report statistics:","timestamp":"2025-10-24 15:37:16","totalArchives":10}
+{"context":"GlobalTeardown","level":"info","message":"Global teardown completed successfully","timestamp":"2025-10-24 15:37:16"}

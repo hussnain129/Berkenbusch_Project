@@ -1,0 +1,184 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e4]:
+    - generic [ref=e6]:
+      - button [ref=e7]:
+        - img
+      - heading "Dashboard" [level=2] [ref=e9]
+      - button [ref=e11]:
+        - img
+      - generic [ref=e14] [cursor=pointer]: JD
+    - generic [ref=e15]:
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - separator [ref=e20]
+          - generic [ref=e21]:
+            - generic [ref=e23]: JD
+            - generic [ref=e24]:
+              - generic [ref=e25]: John Doe
+              - generic [ref=e26]: Admin
+          - separator [ref=e27]
+        - list [ref=e29]:
+          - generic [ref=e30]: Admin Flow
+          - listitem [ref=e31]:
+            - link "Dashboard" [ref=e32] [cursor=pointer]:
+              - /url: /dashboard
+              - img [ref=e33] [cursor=pointer]
+              - generic [ref=e36] [cursor=pointer]: Dashboard
+          - listitem [ref=e37]:
+            - link "Profile" [ref=e38] [cursor=pointer]:
+              - /url: /dashboard/users
+              - img [ref=e39] [cursor=pointer]
+              - generic [ref=e44] [cursor=pointer]: Profile
+          - listitem [ref=e45]:
+            - link "My Users" [ref=e46] [cursor=pointer]:
+              - /url: /dashboard/my-users
+              - img [ref=e47] [cursor=pointer]
+              - generic [ref=e50] [cursor=pointer]: My Users
+          - listitem [ref=e51]:
+            - link "Survey Management" [ref=e52] [cursor=pointer]:
+              - /url: /dashboard/surveys
+              - img [ref=e53] [cursor=pointer]
+              - generic [ref=e55] [cursor=pointer]: Survey Management
+          - listitem [ref=e56]:
+            - link "Check Surveys" [ref=e57] [cursor=pointer]:
+              - /url: /dashboard/check-surveys
+              - img [ref=e58] [cursor=pointer]
+              - generic [ref=e60] [cursor=pointer]: Check Surveys
+          - listitem [ref=e61]:
+            - link "Inspections" [ref=e62] [cursor=pointer]:
+              - /url: /dashboard/inspections
+              - img [ref=e63] [cursor=pointer]
+              - generic [ref=e66] [cursor=pointer]: Inspections
+          - listitem [ref=e67]:
+            - link "Upload Survey" [ref=e68] [cursor=pointer]:
+              - /url: /dashboard/upload-survey
+              - img [ref=e69] [cursor=pointer]
+              - generic [ref=e72] [cursor=pointer]: Upload Survey
+        - button "Toggle Sidebar" [ref=e74]:
+          - img
+          - generic [ref=e75]: Toggle Sidebar
+      - main [ref=e76]:
+        - generic [ref=e77]:
+          - generic [ref=e80]:
+            - img "Admin Avatar" [ref=e82]
+            - generic [ref=e83]:
+              - heading "Welcome back, Admin!" [level=1] [ref=e84]
+              - paragraph [ref=e85]: Manage your surveys and users from here.
+          - generic [ref=e86]:
+            - generic [ref=e87]:
+              - generic [ref=e88]:
+                - generic [ref=e89]: Total Drivers
+                - img [ref=e90]
+              - generic [ref=e95]:
+                - generic [ref=e96]: "24"
+                - paragraph [ref=e97]:
+                  - generic [ref=e98]:
+                    - img [ref=e99]
+                    - text: +2 this month
+            - generic [ref=e102]:
+              - generic [ref=e103]:
+                - generic [ref=e104]: Active Surveys
+                - img [ref=e105]
+              - generic [ref=e107]:
+                - generic [ref=e108]: "12"
+                - paragraph [ref=e109]:
+                  - generic [ref=e110]:
+                    - img [ref=e111]
+                    - text: In progress
+            - generic [ref=e113]:
+              - generic [ref=e114]:
+                - generic [ref=e115]: Completed Surveys
+                - img [ref=e116]
+              - generic [ref=e119]:
+                - generic [ref=e120]: "156"
+                - paragraph [ref=e121]:
+                  - generic [ref=e122]:
+                    - img [ref=e123]
+                    - text: +15 this month
+            - generic [ref=e126]:
+              - generic [ref=e127]:
+                - generic [ref=e128]: Pending Uploads
+                - img [ref=e129]
+              - generic [ref=e132]:
+                - generic [ref=e133]: "3"
+                - paragraph [ref=e134]:
+                  - generic [ref=e135]:
+                    - img [ref=e136]
+                    - text: Need attention
+          - generic [ref=e139]:
+            - generic [ref=e140]:
+              - generic [ref=e141]: Recent Surveys
+              - generic [ref=e142]: Latest survey activities and status
+            - generic [ref=e144]:
+              - generic [ref=e145]:
+                - generic [ref=e146]:
+                  - paragraph [ref=e147]: Berlin City Center Survey
+                  - generic [ref=e148]:
+                    - img [ref=e149]
+                    - paragraph [ref=e154]: John Smith
+                    - img [ref=e155]
+                    - paragraph [ref=e157]: 2024-03-15
+                - generic [ref=e158]:
+                  - generic [ref=e159]: completed
+                  - link [ref=e160] [cursor=pointer]:
+                    - /url: /dashboard/survey/1
+                    - img
+              - generic [ref=e161]:
+                - generic [ref=e162]:
+                  - paragraph [ref=e163]: Hamburg Port Area
+                  - generic [ref=e164]:
+                    - img [ref=e165]
+                    - paragraph [ref=e170]: Alice Johnson
+                    - img [ref=e171]
+                    - paragraph [ref=e173]: 2024-03-14
+                - generic [ref=e174]:
+                  - generic [ref=e175]: in progress
+                  - link [ref=e176] [cursor=pointer]:
+                    - /url: /dashboard/survey/2
+                    - img
+              - generic [ref=e177]:
+                - generic [ref=e178]:
+                  - paragraph [ref=e179]: Munich Downtown
+                  - generic [ref=e180]:
+                    - img [ref=e181]
+                    - paragraph [ref=e186]: Mark Wilson
+                    - img [ref=e187]
+                    - paragraph [ref=e189]: 2024-03-13
+                - generic [ref=e190]:
+                  - generic [ref=e191]: pending
+                  - link [ref=e192] [cursor=pointer]:
+                    - /url: /dashboard/survey/3
+                    - img
+              - link "View All Surveys" [ref=e193] [cursor=pointer]:
+                - /url: /dashboard/surveys
+                - img
+                - text: View All Surveys
+          - generic [ref=e194]:
+            - generic [ref=e195]:
+              - generic [ref=e196]: Quick Actions
+              - generic [ref=e197]: Common tasks and shortcuts
+            - generic [ref=e199]:
+              - link "Upload Survey" [ref=e200] [cursor=pointer]:
+                - /url: /dashboard/upload-survey
+                - img
+                - generic [ref=e201] [cursor=pointer]: Upload Survey
+              - link "Manage Users" [ref=e202] [cursor=pointer]:
+                - /url: /dashboard/my-users
+                - img
+                - generic [ref=e203] [cursor=pointer]: Manage Users
+              - link "Survey Management" [ref=e204] [cursor=pointer]:
+                - /url: /dashboard/check-surveys
+                - img
+                - generic [ref=e205] [cursor=pointer]: Survey Management
+  - region "Notifications (F8)":
+    - list [ref=e207]:
+      - listitem [ref=e208]:
+        - generic [ref=e209]:
+          - generic [ref=e210]: Success
+          - generic [ref=e211]: Welcome back, John!
+        - button [ref=e212]:
+          - img [ref=e213]
+```

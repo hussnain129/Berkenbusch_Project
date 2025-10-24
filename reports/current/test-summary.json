@@ -1,0 +1,12 @@
+{
+  "timestamp": "2025-10-24T10:37:16.051Z",
+  "testRun": {
+    "total": 2,
+    "passed": 0,
+    "failed": 0,
+    "skipped": 0,
+    "duration": 0
+  },
+  "browser": "chromium",
+  "environment": "test"
+}

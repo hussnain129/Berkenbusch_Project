@@ -1,0 +1,11 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="10.367178">
+<testsuite name="usersManagement.spec.ts" timestamp="2025-10-17T12:30:46.928Z" hostname="chromium" tests="1" failures="0" skipped="0" time="6.862" errors="0">
+<testcase name="User Management Tests › should add inspector" classname="usersManagement.spec.ts" time="6.862">
+<system-out>
+<![CDATA[17:30:49 [[32minfo[39m] [CommonUtils]: STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login 
+17:30:50 [[32minfo[39m] [CommonUtils]: STEP: Waiting for page to load 
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

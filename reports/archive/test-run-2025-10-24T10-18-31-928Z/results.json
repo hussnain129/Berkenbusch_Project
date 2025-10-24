@@ -1,0 +1,245 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\playwright.config.ts",
+    "rootDir": "C:/Users/LENOVO/Desktop/Berkenbusch Automation/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\config\\global-setup.ts",
+    "globalTeardown": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\config\\global-teardown.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "json",
+        {
+          "outputFile": "./reports/current/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "./reports/current/junit.xml"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "list",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/LENOVO/Desktop/Berkenbusch Automation/reports/current/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/LENOVO/Desktop/Berkenbusch Automation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 5,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "surveyManagement.spec.ts",
+      "file": "surveyManagement.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Survey Management Tests",
+          "file": "surveyManagement.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should add a Driver",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 34972,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected string: \u001b[32m\"https://gisfrontend.outscalers.com/dashboard\u001b[7m/surveys\u001b[27m\"\u001b[39m\nReceived string: \u001b[31m\"https://\u001b[7mstaging.\u001b[27mgisfrontend.outscalers.com/dashboard\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    9 × unexpected value \"https://staging.gisfrontend.outscalers.com/dashboard\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected string: \u001b[32m\"https://gisfrontend.outscalers.com/dashboard\u001b[7m/surveys\u001b[27m\"\u001b[39m\nReceived string: \u001b[31m\"https://\u001b[7mstaging.\u001b[27mgisfrontend.outscalers.com/dashboard\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    9 × unexpected value \"https://staging.gisfrontend.outscalers.com/dashboard\"\u001b[22m\n\n    at C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\surveyManagement.spec.ts:21:28",
+                        "location": {
+                          "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\surveyManagement.spec.ts",
+                          "column": 28,
+                          "line": 21
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 19 |\u001b[39m         \u001b[36mconst\u001b[39m surveyPage \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mSurveyManagementPage\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m         \u001b[36mawait\u001b[39m surveyPage\u001b[33m.\u001b[39mnavigateToUSurveyManagement\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 21 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[32m'https://gisfrontend.outscalers.com/dashboard/surveys'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 22 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mpause()\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\surveyManagement.spec.ts",
+                            "column": 28,
+                            "line": 21
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected string: \u001b[32m\"https://gisfrontend.outscalers.com/dashboard\u001b[7m/surveys\u001b[27m\"\u001b[39m\nReceived string: \u001b[31m\"https://\u001b[7mstaging.\u001b[27mgisfrontend.outscalers.com/dashboard\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    9 × unexpected value \"https://staging.gisfrontend.outscalers.com/dashboard\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 19 |\u001b[39m         \u001b[36mconst\u001b[39m surveyPage \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mSurveyManagementPage\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m         \u001b[36mawait\u001b[39m surveyPage\u001b[33m.\u001b[39mnavigateToUSurveyManagement\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 21 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[32m'https://gisfrontend.outscalers.com/dashboard/surveys'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 22 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mpause()\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\surveyManagement.spec.ts:21:28\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "17:18:27 [\u001b[32minfo\u001b[39m] [CommonUtils]: STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login \r\n"
+                        },
+                        {
+                          "text": "17:18:53 [\u001b[32minfo\u001b[39m] [CommonUtils]: STEP: Waiting for page to load \r\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-10-21T12:18:26.574Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\surveyManagement.spec.ts",
+                        "column": 28,
+                        "line": 21
+                      }
+                    },
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 30003,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected string: \u001b[32m\"https://gisfrontend.outscalers.com/dashboard\u001b[7m/surveys\u001b[27m\"\u001b[39m\nReceived string: \u001b[31m\"https://\u001b[7mstaging.\u001b[27mgisfrontend.outscalers.com/dashboard\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    9 × unexpected value \"https://staging.gisfrontend.outscalers.com/dashboard\"\u001b[22m\n",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected string: \u001b[32m\"https://gisfrontend.outscalers.com/dashboard\u001b[7m/surveys\u001b[27m\"\u001b[39m\nReceived string: \u001b[31m\"https://\u001b[7mstaging.\u001b[27mgisfrontend.outscalers.com/dashboard\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    9 × unexpected value \"https://staging.gisfrontend.outscalers.com/dashboard\"\u001b[22m\n\n    at C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\surveyManagement.spec.ts:21:28",
+                        "location": {
+                          "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\surveyManagement.spec.ts",
+                          "column": 28,
+                          "line": 21
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 19 |\u001b[39m         \u001b[36mconst\u001b[39m surveyPage \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mSurveyManagementPage\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m         \u001b[36mawait\u001b[39m surveyPage\u001b[33m.\u001b[39mnavigateToUSurveyManagement\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 21 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[32m'https://gisfrontend.outscalers.com/dashboard/surveys'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 22 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mpause()\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\surveyManagement.spec.ts",
+                            "column": 28,
+                            "line": 21
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mpage\u001b[39m\u001b[2m).\u001b[22mtoHaveURL\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nExpected string: \u001b[32m\"https://gisfrontend.outscalers.com/dashboard\u001b[7m/surveys\u001b[27m\"\u001b[39m\nReceived string: \u001b[31m\"https://\u001b[7mstaging.\u001b[27mgisfrontend.outscalers.com/dashboard\"\u001b[39m\nTimeout: 5000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveURL\" with timeout 5000ms\u001b[22m\n\u001b[2m    9 × unexpected value \"https://staging.gisfrontend.outscalers.com/dashboard\"\u001b[22m\n\n\n\u001b[0m \u001b[90m 19 |\u001b[39m         \u001b[36mconst\u001b[39m surveyPage \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mSurveyManagementPage\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m 20 |\u001b[39m         \u001b[36mawait\u001b[39m surveyPage\u001b[33m.\u001b[39mnavigateToUSurveyManagement\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 21 |\u001b[39m         \u001b[36mawait\u001b[39m expect(page)\u001b[33m.\u001b[39mtoHaveURL(\u001b[32m'https://gisfrontend.outscalers.com/dashboard/surveys'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                            \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 22 |\u001b[39m         \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mpause()\u001b[33m;\u001b[39m\n \u001b[90m 23 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 24 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\surveyManagement.spec.ts:21:28\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "17:19:04 [\u001b[32minfo\u001b[39m] [CommonUtils]: STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login \r\n"
+                        },
+                        {
+                          "text": "17:19:26 [\u001b[32minfo\u001b[39m] [CommonUtils]: STEP: Waiting for page to load \r\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2025-10-21T12:19:03.957Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\surveyManagement.spec.ts",
+                        "column": 28,
+                        "line": 21
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "22b656becd908b740cb4-b6c5b3058eb6c61807b8",
+              "file": "surveyManagement.spec.ts",
+              "line": 18,
+              "column": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-10-21T12:18:24.770Z",
+    "duration": 71349.092,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

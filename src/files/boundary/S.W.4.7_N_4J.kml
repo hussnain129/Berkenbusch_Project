@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="S.W.4.7_N_4J" id="S.W.4.7_N_4J">
+	<SimpleField name="fid" type="float"></SimpleField>
+</Schema>
+<Folder><name>S.W.4.7_N_4J</name>
+  <Placemark id="S.W.4.7_N_4J.1">
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#S.W.4.7_N_4J">
+		<SimpleData name="fid">1</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>11.3536637829644,48.0754527256317 11.3849808709706,48.0755338781612 11.3850543985274,48.0545340534985 11.353735169237,48.0544805104613 11.3536637829644,48.0754527256317</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+</Folder>
+</Document></kml>

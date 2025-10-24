@@ -1,0 +1,11 @@
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="19.673937">
+<testsuite name="usersManagement.spec.ts" timestamp="2025-10-17T11:16:02.166Z" hostname="chromium" tests="1" failures="0" skipped="0" time="15.904" errors="0">
+<testcase name="User Management Tests › should add a Driver" classname="usersManagement.spec.ts" time="15.904">
+<system-out>
+<![CDATA[16:16:04 [[32minfo[39m] [CommonUtils]: STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login 
+16:16:06 [[32minfo[39m] [CommonUtils]: STEP: Waiting for page to load 
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

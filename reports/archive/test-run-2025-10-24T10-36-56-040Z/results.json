@@ -1,0 +1,257 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\playwright.config.ts",
+    "rootDir": "C:/Users/LENOVO/Desktop/Berkenbusch Automation/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\config\\global-setup.ts",
+    "globalTeardown": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\config\\global-teardown.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "json",
+        {
+          "outputFile": "./reports/current/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "./reports/current/junit.xml"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "list",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/LENOVO/Desktop/Berkenbusch Automation/reports/current/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/LENOVO/Desktop/Berkenbusch Automation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 5,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "surveyManagement.spec.ts",
+      "file": "surveyManagement.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Survey Management Tests",
+          "file": "surveyManagement.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should add a Driver",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6920,
+                      "error": {
+                        "message": "Error: locator.waitFor: Error: strict mode violation: locator('span:has-text(\"Survey Management\")') resolved to 2 elements:\n    1) <span>Survey Management</span> aka locator('ul').getByRole('link', { name: 'Survey Management' })\n    2) <span>Survey Management</span> aka getByRole('main').getByRole('link', { name: 'Survey Management' })\n\nCall log:\n\u001b[2m  - waiting for locator('span:has-text(\"Survey Management\")') to be visible\u001b[22m\n",
+                        "stack": "Error: locator.waitFor: Error: strict mode violation: locator('span:has-text(\"Survey Management\")') resolved to 2 elements:\n    1) <span>Survey Management</span> aka locator('ul').getByRole('link', { name: 'Survey Management' })\n    2) <span>Survey Management</span> aka getByRole('main').getByRole('link', { name: 'Survey Management' })\n\nCall log:\n\u001b[2m  - waiting for locator('span:has-text(\"Survey Management\")') to be visible\u001b[22m\n\n    at CommonUtils.waitForElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:15:19)\n    at CommonUtils.clickElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:24:36)\n    at SurveyManagementPage.navigateToUSurveyManagement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\pages\\survey-management-page.ts:17:9)\n    at C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\surveyManagement.spec.ts:20:9",
+                        "location": {
+                          "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts",
+                          "column": 19,
+                          "line": 15
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\src\\utils\\common-utils.ts:15\n\n\u001b[0m \u001b[90m 13 |\u001b[39m     \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mlogger\u001b[33m.\u001b[39mlogElementInteraction(\u001b[32m'waitForElement'\u001b[39m\u001b[33m,\u001b[39m selector)\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m     \u001b[36mconst\u001b[39m element \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(selector)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m element\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m\u001b[33m,\u001b[39m timeout })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m     \u001b[36mreturn\u001b[39m element\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   }\n \u001b[90m 18 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts",
+                            "column": 19,
+                            "line": 15
+                          },
+                          "message": "Error: locator.waitFor: Error: strict mode violation: locator('span:has-text(\"Survey Management\")') resolved to 2 elements:\n    1) <span>Survey Management</span> aka locator('ul').getByRole('link', { name: 'Survey Management' })\n    2) <span>Survey Management</span> aka getByRole('main').getByRole('link', { name: 'Survey Management' })\n\nCall log:\n\u001b[2m  - waiting for locator('span:has-text(\"Survey Management\")') to be visible\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\src\\utils\\common-utils.ts:15\n\n\u001b[0m \u001b[90m 13 |\u001b[39m     \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mlogger\u001b[33m.\u001b[39mlogElementInteraction(\u001b[32m'waitForElement'\u001b[39m\u001b[33m,\u001b[39m selector)\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m     \u001b[36mconst\u001b[39m element \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(selector)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m element\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m\u001b[33m,\u001b[39m timeout })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m     \u001b[36mreturn\u001b[39m element\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   }\n \u001b[90m 18 |\u001b[39m\u001b[0m\n\u001b[2m    at CommonUtils.waitForElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:15:19)\u001b[22m\n\u001b[2m    at CommonUtils.clickElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:24:36)\u001b[22m\n\u001b[2m    at SurveyManagementPage.navigateToUSurveyManagement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\pages\\survey-management-page.ts:17:9)\u001b[22m\n\u001b[2m    at C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\surveyManagement.spec.ts:20:9\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "15:21:37 [\u001b[32minfo\u001b[39m] [CommonUtils]: STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login \r\n"
+                        },
+                        {
+                          "text": "15:21:39 [\u001b[32minfo\u001b[39m] [CommonUtils]: STEP: Waiting for page to load \r\n"
+                        },
+                        {
+                          "text": "15:21:41 [\u001b[33mwarn\u001b[39m] [CommonUtils]: Click attempt 1 failed, retrying... {\n  \"selector\": \"span:has-text(\\\"Survey Management\\\")\",\n  \"error\": {\n    \"name\": \"Error\"\n  }\n}\r\n"
+                        },
+                        {
+                          "text": "15:21:42 [\u001b[33mwarn\u001b[39m] [CommonUtils]: Click attempt 2 failed, retrying... {\n  \"selector\": \"span:has-text(\\\"Survey Management\\\")\",\n  \"error\": {\n    \"name\": \"Error\"\n  }\n}\r\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-10-24T10:21:36.932Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts",
+                        "column": 19,
+                        "line": 15
+                      }
+                    },
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 6123,
+                      "error": {
+                        "message": "Error: locator.waitFor: Error: strict mode violation: locator('span:has-text(\"Survey Management\")') resolved to 2 elements:\n    1) <span>Survey Management</span> aka locator('ul').getByRole('link', { name: 'Survey Management' })\n    2) <span>Survey Management</span> aka getByRole('main').getByRole('link', { name: 'Survey Management' })\n\nCall log:\n\u001b[2m  - waiting for locator('span:has-text(\"Survey Management\")') to be visible\u001b[22m\n",
+                        "stack": "Error: locator.waitFor: Error: strict mode violation: locator('span:has-text(\"Survey Management\")') resolved to 2 elements:\n    1) <span>Survey Management</span> aka locator('ul').getByRole('link', { name: 'Survey Management' })\n    2) <span>Survey Management</span> aka getByRole('main').getByRole('link', { name: 'Survey Management' })\n\nCall log:\n\u001b[2m  - waiting for locator('span:has-text(\"Survey Management\")') to be visible\u001b[22m\n\n    at CommonUtils.waitForElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:15:19)\n    at CommonUtils.clickElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:24:36)\n    at SurveyManagementPage.navigateToUSurveyManagement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\pages\\survey-management-page.ts:17:9)\n    at C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\surveyManagement.spec.ts:20:9",
+                        "location": {
+                          "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts",
+                          "column": 19,
+                          "line": 15
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\src\\utils\\common-utils.ts:15\n\n\u001b[0m \u001b[90m 13 |\u001b[39m     \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mlogger\u001b[33m.\u001b[39mlogElementInteraction(\u001b[32m'waitForElement'\u001b[39m\u001b[33m,\u001b[39m selector)\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m     \u001b[36mconst\u001b[39m element \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(selector)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m element\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m\u001b[33m,\u001b[39m timeout })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m     \u001b[36mreturn\u001b[39m element\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   }\n \u001b[90m 18 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts",
+                            "column": 19,
+                            "line": 15
+                          },
+                          "message": "Error: locator.waitFor: Error: strict mode violation: locator('span:has-text(\"Survey Management\")') resolved to 2 elements:\n    1) <span>Survey Management</span> aka locator('ul').getByRole('link', { name: 'Survey Management' })\n    2) <span>Survey Management</span> aka getByRole('main').getByRole('link', { name: 'Survey Management' })\n\nCall log:\n\u001b[2m  - waiting for locator('span:has-text(\"Survey Management\")') to be visible\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\src\\utils\\common-utils.ts:15\n\n\u001b[0m \u001b[90m 13 |\u001b[39m     \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mlogger\u001b[33m.\u001b[39mlogElementInteraction(\u001b[32m'waitForElement'\u001b[39m\u001b[33m,\u001b[39m selector)\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m     \u001b[36mconst\u001b[39m element \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(selector)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m element\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m\u001b[33m,\u001b[39m timeout })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m     \u001b[36mreturn\u001b[39m element\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   }\n \u001b[90m 18 |\u001b[39m\u001b[0m\n\u001b[2m    at CommonUtils.waitForElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:15:19)\u001b[22m\n\u001b[2m    at CommonUtils.clickElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:24:36)\u001b[22m\n\u001b[2m    at SurveyManagementPage.navigateToUSurveyManagement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\pages\\survey-management-page.ts:17:9)\u001b[22m\n\u001b[2m    at C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\surveyManagement.spec.ts:20:9\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "15:21:46 [\u001b[32minfo\u001b[39m] [CommonUtils]: STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login \r\n"
+                        },
+                        {
+                          "text": "15:21:47 [\u001b[32minfo\u001b[39m] [CommonUtils]: STEP: Waiting for page to load \r\n"
+                        },
+                        {
+                          "text": "15:21:49 [\u001b[33mwarn\u001b[39m] [CommonUtils]: Click attempt 1 failed, retrying... {\n  \"selector\": \"span:has-text(\\\"Survey Management\\\")\",\n  \"error\": {\n    \"name\": \"Error\"\n  }\n}\r\n"
+                        },
+                        {
+                          "text": "15:21:50 [\u001b[33mwarn\u001b[39m] [CommonUtils]: Click attempt 2 failed, retrying... {\n  \"selector\": \"span:has-text(\\\"Survey Management\\\")\",\n  \"error\": {\n    \"name\": \"Error\"\n  }\n}\r\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2025-10-24T10:21:45.732Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts",
+                        "column": 19,
+                        "line": 15
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "22b656becd908b740cb4-b6c5b3058eb6c61807b8",
+              "file": "surveyManagement.spec.ts",
+              "line": 18,
+              "column": 10
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-10-24T10:21:35.065Z",
+    "duration": 17764.664,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

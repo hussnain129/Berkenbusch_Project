@@ -1,0 +1,213 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\playwright.config.ts",
+    "rootDir": "C:/Users/LENOVO/Desktop/Berkenbusch Automation/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\config\\global-setup.ts",
+    "globalTeardown": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\config\\global-teardown.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "json",
+        {
+          "outputFile": "./reports/current/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "./reports/current/junit.xml"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "list",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/LENOVO/Desktop/Berkenbusch Automation/reports/current/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/LENOVO/Desktop/Berkenbusch Automation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 5,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "usersManagement.spec.ts",
+      "file": "usersManagement.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "User Management Tests",
+          "file": "usersManagement.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should add inspector",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 38067,
+                      "error": {
+                        "message": "TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Create Driver\\']') to be visible\u001b[22m\n",
+                        "stack": "TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Create Driver\\']') to be visible\u001b[22m\n\n    at CommonUtils.waitForElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:15:19)\n    at CommonUtils.clickElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:24:36)\n    at UsersManagementPage.createInspector (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\pages\\users_management_Page.ts:83:9)\n    at C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\usersManagement.spec.ts:41:5",
+                        "location": {
+                          "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts",
+                          "column": 19,
+                          "line": 15
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\src\\utils\\common-utils.ts:15\n\n\u001b[0m \u001b[90m 13 |\u001b[39m     \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mlogger\u001b[33m.\u001b[39mlogElementInteraction(\u001b[32m'waitForElement'\u001b[39m\u001b[33m,\u001b[39m selector)\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m     \u001b[36mconst\u001b[39m element \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(selector)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m element\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m\u001b[33m,\u001b[39m timeout })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m     \u001b[36mreturn\u001b[39m element\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   }\n \u001b[90m 18 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts",
+                            "column": 19,
+                            "line": 15
+                          },
+                          "message": "TimeoutError: locator.waitFor: Timeout 10000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('//button[text()=\\'Create Driver\\']') to be visible\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\src\\utils\\common-utils.ts:15\n\n\u001b[0m \u001b[90m 13 |\u001b[39m     \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mlogger\u001b[33m.\u001b[39mlogElementInteraction(\u001b[32m'waitForElement'\u001b[39m\u001b[33m,\u001b[39m selector)\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m     \u001b[36mconst\u001b[39m element \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(selector)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m element\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m\u001b[33m,\u001b[39m timeout })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m     \u001b[36mreturn\u001b[39m element\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   }\n \u001b[90m 18 |\u001b[39m\u001b[0m\n\u001b[2m    at CommonUtils.waitForElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:15:19)\u001b[22m\n\u001b[2m    at CommonUtils.clickElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:24:36)\u001b[22m\n\u001b[2m    at UsersManagementPage.createInspector (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\pages\\users_management_Page.ts:83:9)\u001b[22m\n\u001b[2m    at C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\usersManagement.spec.ts:41:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "17:29:34 [\u001b[32minfo\u001b[39m] [CommonUtils]: STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login \r\n"
+                        },
+                        {
+                          "text": "17:29:36 [\u001b[32minfo\u001b[39m] [CommonUtils]: STEP: Waiting for page to load \r\n"
+                        },
+                        {
+                          "text": "17:29:49 [\u001b[33mwarn\u001b[39m] [CommonUtils]: Click attempt 1 failed, retrying... {\n  \"selector\": \"//button[text()='Create Driver']\",\n  \"error\": {\n    \"name\": \"TimeoutError\"\n  }\n}\r\n"
+                        },
+                        {
+                          "text": "17:30:00 [\u001b[33mwarn\u001b[39m] [CommonUtils]: Click attempt 2 failed, retrying... {\n  \"selector\": \"//button[text()='Create Driver']\",\n  \"error\": {\n    \"name\": \"TimeoutError\"\n  }\n}\r\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-10-17T12:29:33.963Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\usersManagement-User-Management-Tests-should-add-inspector-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\usersManagement-User-Management-Tests-should-add-inspector-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\usersManagement-User-Management-Tests-should-add-inspector-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts",
+                        "column": 19,
+                        "line": 15
+                      }
+                    },
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "interrupted",
+                      "duration": 1124,
+                      "error": {
+                        "message": "Error: browserContext.newPage: Test ended.",
+                        "stack": "Error: browserContext.newPage: Test ended."
+                      },
+                      "errors": [
+                        {
+                          "message": "Error: browserContext.newPage: Test ended."
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2025-10-17T12:30:18.370Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\usersManagement-User-Management-Tests-should-add-inspector-chromium-retry1\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d003b4c2619237a9a037-5346167ebb242213e456",
+              "file": "usersManagement.spec.ts",
+              "line": 40,
+              "column": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-10-17T12:29:31.725Z",
+    "duration": 50868.108,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

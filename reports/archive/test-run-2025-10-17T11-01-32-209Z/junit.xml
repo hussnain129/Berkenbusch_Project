@@ -1,0 +1,129 @@
+<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="21.401086">
+<testsuite name="usersManagement.spec.ts" timestamp="2025-10-17T10:59:15.382Z" hostname="chromium" tests="1" failures="1" skipped="0" time="15.594" errors="0">
+<testcase name="User Management Tests › should add a Driver" classname="usersManagement.spec.ts" time="15.594">
+<failure message="usersManagement.spec.ts:24:8 should add a Driver" type="FAILURE">
+<![CDATA[  [chromium] › usersManagement.spec.ts:24:8 › User Management Tests › should add a Driver ──────────
+
+    Error: locator.waitFor: Error: strict mode violation: locator('[role="option"]:has-text("Active")') resolved to 2 elements:
+        1) <div role="option" tabindex="-1" aria-selected="false" data-state="unchecked" aria-labelledby="radix-«r18»" data-radix-collection-item="" class="relative flex w-full cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50">…</div> aka getByRole('option', { name: 'Active', exact: true })
+        2) <div role="option" tabindex="-1" aria-selected="false" data-state="unchecked" aria-labelledby="radix-«r19»" data-radix-collection-item="" class="relative flex w-full cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50">…</div> aka getByRole('option', { name: 'Inactive' })
+
+    Call log:
+      - waiting for locator('[role="option"]:has-text("Active")') to be visible
+
+
+       at ..\src\utils\common-utils.ts:15
+
+      13 |     this.logger.logElementInteraction('waitForElement', selector);
+      14 |     const element = this.page.locator(selector);
+    > 15 |     await element.waitFor({ state: 'visible', timeout });
+         |                   ^
+      16 |     return element;
+      17 |   }
+      18 |
+        at CommonUtils.waitForElement (C:\Users\LENOVO\Desktop\Berkenbusch Automation\src\utils\common-utils.ts:15:19)
+        at CommonUtils.clickElement (C:\Users\LENOVO\Desktop\Berkenbusch Automation\src\utils\common-utils.ts:24:36)
+        at UsersManagementPage.createDriver (C:\Users\LENOVO\Desktop\Berkenbusch Automation\src\pages\users_management_Page.ts:57:9)
+        at C:\Users\LENOVO\Desktop\Berkenbusch Automation\tests\usersManagement.spec.ts:26:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\reports\current\test-results\usersManagement-User-Management-Tests-should-add-a-Driver-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\reports\current\test-results\usersManagement-User-Management-Tests-should-add-a-Driver-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\reports\current\test-results\usersManagement-User-Management-Tests-should-add-a-Driver-chromium\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: locator.waitFor: Error: strict mode violation: locator('[role="option"]:has-text("Active")') resolved to 2 elements:
+        1) <div role="option" tabindex="-1" aria-selected="false" data-state="unchecked" aria-labelledby="radix-«r1m»" data-radix-collection-item="" class="relative flex w-full cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50">…</div> aka getByRole('option', { name: 'Active', exact: true })
+        2) <div role="option" tabindex="-1" aria-selected="false" data-state="unchecked" aria-labelledby="radix-«r1n»" data-radix-collection-item="" class="relative flex w-full cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50">…</div> aka getByRole('option', { name: 'Inactive' })
+
+    Call log:
+      - waiting for locator('[role="option"]:has-text("Active")') to be visible
+
+
+       at ..\src\utils\common-utils.ts:15
+
+      13 |     this.logger.logElementInteraction('waitForElement', selector);
+      14 |     const element = this.page.locator(selector);
+    > 15 |     await element.waitFor({ state: 'visible', timeout });
+         |                   ^
+      16 |     return element;
+      17 |   }
+      18 |
+        at CommonUtils.waitForElement (C:\Users\LENOVO\Desktop\Berkenbusch Automation\src\utils\common-utils.ts:15:19)
+        at CommonUtils.clickElement (C:\Users\LENOVO\Desktop\Berkenbusch Automation\src\utils\common-utils.ts:24:36)
+        at UsersManagementPage.createDriver (C:\Users\LENOVO\Desktop\Berkenbusch Automation\src\pages\users_management_Page.ts:57:9)
+        at C:\Users\LENOVO\Desktop\Berkenbusch Automation\tests\usersManagement.spec.ts:26:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\reports\current\test-results\usersManagement-User-Management-Tests-should-add-a-Driver-chromium-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\reports\current\test-results\usersManagement-User-Management-Tests-should-add-a-Driver-chromium-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\reports\current\test-results\usersManagement-User-Management-Tests-should-add-a-Driver-chromium-retry1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\reports\current\test-results\usersManagement-User-Management-Tests-should-add-a-Driver-chromium-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\reports\current\test-results\usersManagement-User-Management-Tests-should-add-a-Driver-chromium-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[15:59:17 [[32minfo[39m] [CommonUtils]: STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login 
+15:59:19 [[32minfo[39m] [CommonUtils]: STEP: Waiting for page to load 
+15:59:22 [[33mwarn[39m] [CommonUtils]: Click attempt 1 failed, retrying... {
+  "selector": "[role=\"option\"]:has-text(\"Active\")",
+  "error": {
+    "name": "Error"
+  }
+}
+15:59:23 [[33mwarn[39m] [CommonUtils]: Click attempt 2 failed, retrying... {
+  "selector": "[role=\"option\"]:has-text(\"Active\")",
+  "error": {
+    "name": "Error"
+  }
+}
+
+[[ATTACHMENT|test-results\usersManagement-User-Management-Tests-should-add-a-Driver-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\usersManagement-User-Management-Tests-should-add-a-Driver-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\usersManagement-User-Management-Tests-should-add-a-Driver-chromium\error-context.md]]
+15:59:26 [[32minfo[39m] [CommonUtils]: STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login 
+15:59:28 [[32minfo[39m] [CommonUtils]: STEP: Waiting for page to load 
+15:59:31 [[33mwarn[39m] [CommonUtils]: Click attempt 1 failed, retrying... {
+  "selector": "[role=\"option\"]:has-text(\"Active\")",
+  "error": {
+    "name": "Error"
+  }
+}
+15:59:32 [[33mwarn[39m] [CommonUtils]: Click attempt 2 failed, retrying... {
+  "selector": "[role=\"option\"]:has-text(\"Active\")",
+  "error": {
+    "name": "Error"
+  }
+}
+
+[[ATTACHMENT|test-results\usersManagement-User-Management-Tests-should-add-a-Driver-chromium-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\usersManagement-User-Management-Tests-should-add-a-Driver-chromium-retry1\video.webm]]
+
+[[ATTACHMENT|test-results\usersManagement-User-Management-Tests-should-add-a-Driver-chromium-retry1\error-context.md]]
+
+[[ATTACHMENT|test-results\usersManagement-User-Management-Tests-should-add-a-Driver-chromium-retry1\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

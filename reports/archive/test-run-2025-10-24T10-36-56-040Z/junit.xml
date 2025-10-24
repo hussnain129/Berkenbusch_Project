@@ -1,0 +1,129 @@
+<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="17.764664">
+<testsuite name="surveyManagement.spec.ts" timestamp="2025-10-24T10:21:35.531Z" hostname="chromium" tests="1" failures="1" skipped="0" time="13.043" errors="0">
+<testcase name="Survey Management Tests › should add a Driver" classname="surveyManagement.spec.ts" time="13.043">
+<failure message="surveyManagement.spec.ts:18:10 should add a Driver" type="FAILURE">
+<![CDATA[  [chromium] › surveyManagement.spec.ts:18:10 › Survey Management Tests › should add a Driver ──────
+
+    Error: locator.waitFor: Error: strict mode violation: locator('span:has-text("Survey Management")') resolved to 2 elements:
+        1) <span>Survey Management</span> aka locator('ul').getByRole('link', { name: 'Survey Management' })
+        2) <span>Survey Management</span> aka getByRole('main').getByRole('link', { name: 'Survey Management' })
+
+    Call log:
+      - waiting for locator('span:has-text("Survey Management")') to be visible
+
+
+       at ..\src\utils\common-utils.ts:15
+
+      13 |     this.logger.logElementInteraction('waitForElement', selector);
+      14 |     const element = this.page.locator(selector);
+    > 15 |     await element.waitFor({ state: 'visible', timeout });
+         |                   ^
+      16 |     return element;
+      17 |   }
+      18 |
+        at CommonUtils.waitForElement (C:\Users\LENOVO\Desktop\Berkenbusch Automation\src\utils\common-utils.ts:15:19)
+        at CommonUtils.clickElement (C:\Users\LENOVO\Desktop\Berkenbusch Automation\src\utils\common-utils.ts:24:36)
+        at SurveyManagementPage.navigateToUSurveyManagement (C:\Users\LENOVO\Desktop\Berkenbusch Automation\src\pages\survey-management-page.ts:17:9)
+        at C:\Users\LENOVO\Desktop\Berkenbusch Automation\tests\surveyManagement.spec.ts:20:9
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\reports\current\test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\reports\current\test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\reports\current\test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Error: locator.waitFor: Error: strict mode violation: locator('span:has-text("Survey Management")') resolved to 2 elements:
+        1) <span>Survey Management</span> aka locator('ul').getByRole('link', { name: 'Survey Management' })
+        2) <span>Survey Management</span> aka getByRole('main').getByRole('link', { name: 'Survey Management' })
+
+    Call log:
+      - waiting for locator('span:has-text("Survey Management")') to be visible
+
+
+       at ..\src\utils\common-utils.ts:15
+
+      13 |     this.logger.logElementInteraction('waitForElement', selector);
+      14 |     const element = this.page.locator(selector);
+    > 15 |     await element.waitFor({ state: 'visible', timeout });
+         |                   ^
+      16 |     return element;
+      17 |   }
+      18 |
+        at CommonUtils.waitForElement (C:\Users\LENOVO\Desktop\Berkenbusch Automation\src\utils\common-utils.ts:15:19)
+        at CommonUtils.clickElement (C:\Users\LENOVO\Desktop\Berkenbusch Automation\src\utils\common-utils.ts:24:36)
+        at SurveyManagementPage.navigateToUSurveyManagement (C:\Users\LENOVO\Desktop\Berkenbusch Automation\src\pages\survey-management-page.ts:17:9)
+        at C:\Users\LENOVO\Desktop\Berkenbusch Automation\tests\surveyManagement.spec.ts:20:9
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\reports\current\test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\reports\current\test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\reports\current\test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\reports\current\test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\reports\current\test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[15:21:37 [[32minfo[39m] [CommonUtils]: STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login 
+15:21:39 [[32minfo[39m] [CommonUtils]: STEP: Waiting for page to load 
+15:21:41 [[33mwarn[39m] [CommonUtils]: Click attempt 1 failed, retrying... {
+  "selector": "span:has-text(\"Survey Management\")",
+  "error": {
+    "name": "Error"
+  }
+}
+15:21:42 [[33mwarn[39m] [CommonUtils]: Click attempt 2 failed, retrying... {
+  "selector": "span:has-text(\"Survey Management\")",
+  "error": {
+    "name": "Error"
+  }
+}
+
+[[ATTACHMENT|test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium\error-context.md]]
+15:21:46 [[32minfo[39m] [CommonUtils]: STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login 
+15:21:47 [[32minfo[39m] [CommonUtils]: STEP: Waiting for page to load 
+15:21:49 [[33mwarn[39m] [CommonUtils]: Click attempt 1 failed, retrying... {
+  "selector": "span:has-text(\"Survey Management\")",
+  "error": {
+    "name": "Error"
+  }
+}
+15:21:50 [[33mwarn[39m] [CommonUtils]: Click attempt 2 failed, retrying... {
+  "selector": "span:has-text(\"Survey Management\")",
+  "error": {
+    "name": "Error"
+  }
+}
+
+[[ATTACHMENT|test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\video.webm]]
+
+[[ATTACHMENT|test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\error-context.md]]
+
+[[ATTACHMENT|test-results\surveyManagement-Survey-Management-Tests-should-add-a-Driver-chromium-retry1\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

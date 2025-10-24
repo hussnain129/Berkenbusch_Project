@@ -1,0 +1,78 @@
+<testsuites id="" name="" tests="1" failures="1" skipped="0" errors="0" time="50.868108">
+<testsuite name="usersManagement.spec.ts" timestamp="2025-10-17T12:29:32.284Z" hostname="chromium" tests="1" failures="1" skipped="0" time="39.191" errors="0">
+<testcase name="User Management Tests › should add inspector" classname="usersManagement.spec.ts" time="39.191">
+<failure message="usersManagement.spec.ts:40:8 should add inspector" type="FAILURE">
+<![CDATA[  [chromium] › usersManagement.spec.ts:40:8 › User Management Tests › should add inspector ─────────
+
+    TimeoutError: locator.waitFor: Timeout 10000ms exceeded.
+    Call log:
+      - waiting for locator('//button[text()=\'Create Driver\']') to be visible
+
+
+       at ..\src\utils\common-utils.ts:15
+
+      13 |     this.logger.logElementInteraction('waitForElement', selector);
+      14 |     const element = this.page.locator(selector);
+    > 15 |     await element.waitFor({ state: 'visible', timeout });
+         |                   ^
+      16 |     return element;
+      17 |   }
+      18 |
+        at CommonUtils.waitForElement (C:\Users\LENOVO\Desktop\Berkenbusch Automation\src\utils\common-utils.ts:15:19)
+        at CommonUtils.clickElement (C:\Users\LENOVO\Desktop\Berkenbusch Automation\src\utils\common-utils.ts:24:36)
+        at UsersManagementPage.createInspector (C:\Users\LENOVO\Desktop\Berkenbusch Automation\src\pages\users_management_Page.ts:83:9)
+        at C:\Users\LENOVO\Desktop\Berkenbusch Automation\tests\usersManagement.spec.ts:41:5
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    ..\reports\current\test-results\usersManagement-User-Management-Tests-should-add-inspector-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    attachment #2: video (video/webm) ──────────────────────────────────────────────────────────────
+    ..\reports\current\test-results\usersManagement-User-Management-Tests-should-add-inspector-chromium\video.webm
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: ..\reports\current\test-results\usersManagement-User-Management-Tests-should-add-inspector-chromium\error-context.md
+
+    Retry #1 ───────────────────────────────────────────────────────────────────────────────────────
+
+    Test was interrupted.
+
+    Error: browserContext.newPage: Test ended.
+
+    attachment #1: trace (application/zip) ─────────────────────────────────────────────────────────
+    ..\reports\current\test-results\usersManagement-User-Management-Tests-should-add-inspector-chromium-retry1\trace.zip
+    Usage:
+
+        npx playwright show-trace ..\reports\current\test-results\usersManagement-User-Management-Tests-should-add-inspector-chromium-retry1\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+]]>
+</failure>
+<system-out>
+<![CDATA[17:29:34 [[32minfo[39m] [CommonUtils]: STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login 
+17:29:36 [[32minfo[39m] [CommonUtils]: STEP: Waiting for page to load 
+17:29:49 [[33mwarn[39m] [CommonUtils]: Click attempt 1 failed, retrying... {
+  "selector": "//button[text()='Create Driver']",
+  "error": {
+    "name": "TimeoutError"
+  }
+}
+17:30:00 [[33mwarn[39m] [CommonUtils]: Click attempt 2 failed, retrying... {
+  "selector": "//button[text()='Create Driver']",
+  "error": {
+    "name": "TimeoutError"
+  }
+}
+
+[[ATTACHMENT|test-results\usersManagement-User-Management-Tests-should-add-inspector-chromium\test-failed-1.png]]
+
+[[ATTACHMENT|test-results\usersManagement-User-Management-Tests-should-add-inspector-chromium\video.webm]]
+
+[[ATTACHMENT|test-results\usersManagement-User-Management-Tests-should-add-inspector-chromium\error-context.md]]
+
+[[ATTACHMENT|test-results\usersManagement-User-Management-Tests-should-add-inspector-chromium-retry1\trace.zip]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

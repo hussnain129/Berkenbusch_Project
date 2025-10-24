@@ -1,0 +1,257 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\playwright.config.ts",
+    "rootDir": "C:/Users/LENOVO/Desktop/Berkenbusch Automation/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\config\\global-setup.ts",
+    "globalTeardown": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\config\\global-teardown.ts",
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "json",
+        {
+          "outputFile": "./reports/current/results.json"
+        }
+      ],
+      [
+        "junit",
+        {
+          "outputFile": "./reports/current/junit.xml"
+        }
+      ],
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report"
+        }
+      ],
+      [
+        "list",
+        null
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/LENOVO/Desktop/Berkenbusch Automation/reports/current/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/LENOVO/Desktop/Berkenbusch Automation/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.55.0",
+    "workers": 5,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "usersManagement.spec.ts",
+      "file": "usersManagement.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "User Management Tests",
+          "file": "usersManagement.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "should add a Driver",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 7428,
+                      "error": {
+                        "message": "Error: locator.waitFor: Error: strict mode violation: locator('[role=\"option\"]:has-text(\"Active\")') resolved to 2 elements:\n    1) <div role=\"option\" tabindex=\"-1\" aria-selected=\"false\" data-state=\"unchecked\" aria-labelledby=\"radix-«r18»\" data-radix-collection-item=\"\" class=\"relative flex w-full cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50\">…</div> aka getByRole('option', { name: 'Active', exact: true })\n    2) <div role=\"option\" tabindex=\"-1\" aria-selected=\"false\" data-state=\"unchecked\" aria-labelledby=\"radix-«r19»\" data-radix-collection-item=\"\" class=\"relative flex w-full cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50\">…</div> aka getByRole('option', { name: 'Inactive' })\n\nCall log:\n\u001b[2m  - waiting for locator('[role=\"option\"]:has-text(\"Active\")') to be visible\u001b[22m\n",
+                        "stack": "Error: locator.waitFor: Error: strict mode violation: locator('[role=\"option\"]:has-text(\"Active\")') resolved to 2 elements:\n    1) <div role=\"option\" tabindex=\"-1\" aria-selected=\"false\" data-state=\"unchecked\" aria-labelledby=\"radix-«r18»\" data-radix-collection-item=\"\" class=\"relative flex w-full cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50\">…</div> aka getByRole('option', { name: 'Active', exact: true })\n    2) <div role=\"option\" tabindex=\"-1\" aria-selected=\"false\" data-state=\"unchecked\" aria-labelledby=\"radix-«r19»\" data-radix-collection-item=\"\" class=\"relative flex w-full cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50\">…</div> aka getByRole('option', { name: 'Inactive' })\n\nCall log:\n\u001b[2m  - waiting for locator('[role=\"option\"]:has-text(\"Active\")') to be visible\u001b[22m\n\n    at CommonUtils.waitForElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:15:19)\n    at CommonUtils.clickElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:24:36)\n    at UsersManagementPage.createDriver (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\pages\\users_management_Page.ts:57:9)\n    at C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\usersManagement.spec.ts:26:5",
+                        "location": {
+                          "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts",
+                          "column": 19,
+                          "line": 15
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\src\\utils\\common-utils.ts:15\n\n\u001b[0m \u001b[90m 13 |\u001b[39m     \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mlogger\u001b[33m.\u001b[39mlogElementInteraction(\u001b[32m'waitForElement'\u001b[39m\u001b[33m,\u001b[39m selector)\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m     \u001b[36mconst\u001b[39m element \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(selector)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m element\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m\u001b[33m,\u001b[39m timeout })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m     \u001b[36mreturn\u001b[39m element\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   }\n \u001b[90m 18 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts",
+                            "column": 19,
+                            "line": 15
+                          },
+                          "message": "Error: locator.waitFor: Error: strict mode violation: locator('[role=\"option\"]:has-text(\"Active\")') resolved to 2 elements:\n    1) <div role=\"option\" tabindex=\"-1\" aria-selected=\"false\" data-state=\"unchecked\" aria-labelledby=\"radix-«r18»\" data-radix-collection-item=\"\" class=\"relative flex w-full cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50\">…</div> aka getByRole('option', { name: 'Active', exact: true })\n    2) <div role=\"option\" tabindex=\"-1\" aria-selected=\"false\" data-state=\"unchecked\" aria-labelledby=\"radix-«r19»\" data-radix-collection-item=\"\" class=\"relative flex w-full cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50\">…</div> aka getByRole('option', { name: 'Inactive' })\n\nCall log:\n\u001b[2m  - waiting for locator('[role=\"option\"]:has-text(\"Active\")') to be visible\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\src\\utils\\common-utils.ts:15\n\n\u001b[0m \u001b[90m 13 |\u001b[39m     \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mlogger\u001b[33m.\u001b[39mlogElementInteraction(\u001b[32m'waitForElement'\u001b[39m\u001b[33m,\u001b[39m selector)\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m     \u001b[36mconst\u001b[39m element \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(selector)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m element\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m\u001b[33m,\u001b[39m timeout })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m     \u001b[36mreturn\u001b[39m element\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   }\n \u001b[90m 18 |\u001b[39m\u001b[0m\n\u001b[2m    at CommonUtils.waitForElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:15:19)\u001b[22m\n\u001b[2m    at CommonUtils.clickElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:24:36)\u001b[22m\n\u001b[2m    at UsersManagementPage.createDriver (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\pages\\users_management_Page.ts:57:9)\u001b[22m\n\u001b[2m    at C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\usersManagement.spec.ts:26:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "15:59:17 [\u001b[32minfo\u001b[39m] [CommonUtils]: STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login \r\n"
+                        },
+                        {
+                          "text": "15:59:19 [\u001b[32minfo\u001b[39m] [CommonUtils]: STEP: Waiting for page to load \r\n"
+                        },
+                        {
+                          "text": "15:59:22 [\u001b[33mwarn\u001b[39m] [CommonUtils]: Click attempt 1 failed, retrying... {\n  \"selector\": \"[role=\\\"option\\\"]:has-text(\\\"Active\\\")\",\n  \"error\": {\n    \"name\": \"Error\"\n  }\n}\r\n"
+                        },
+                        {
+                          "text": "15:59:23 [\u001b[33mwarn\u001b[39m] [CommonUtils]: Click attempt 2 failed, retrying... {\n  \"selector\": \"[role=\\\"option\\\"]:has-text(\\\"Active\\\")\",\n  \"error\": {\n    \"name\": \"Error\"\n  }\n}\r\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-10-17T10:59:16.786Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\usersManagement-User-Management-Tests-should-add-a-Driver-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\usersManagement-User-Management-Tests-should-add-a-Driver-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\usersManagement-User-Management-Tests-should-add-a-Driver-chromium\\error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts",
+                        "column": 19,
+                        "line": 15
+                      }
+                    },
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 8166,
+                      "error": {
+                        "message": "Error: locator.waitFor: Error: strict mode violation: locator('[role=\"option\"]:has-text(\"Active\")') resolved to 2 elements:\n    1) <div role=\"option\" tabindex=\"-1\" aria-selected=\"false\" data-state=\"unchecked\" aria-labelledby=\"radix-«r1m»\" data-radix-collection-item=\"\" class=\"relative flex w-full cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50\">…</div> aka getByRole('option', { name: 'Active', exact: true })\n    2) <div role=\"option\" tabindex=\"-1\" aria-selected=\"false\" data-state=\"unchecked\" aria-labelledby=\"radix-«r1n»\" data-radix-collection-item=\"\" class=\"relative flex w-full cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50\">…</div> aka getByRole('option', { name: 'Inactive' })\n\nCall log:\n\u001b[2m  - waiting for locator('[role=\"option\"]:has-text(\"Active\")') to be visible\u001b[22m\n",
+                        "stack": "Error: locator.waitFor: Error: strict mode violation: locator('[role=\"option\"]:has-text(\"Active\")') resolved to 2 elements:\n    1) <div role=\"option\" tabindex=\"-1\" aria-selected=\"false\" data-state=\"unchecked\" aria-labelledby=\"radix-«r1m»\" data-radix-collection-item=\"\" class=\"relative flex w-full cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50\">…</div> aka getByRole('option', { name: 'Active', exact: true })\n    2) <div role=\"option\" tabindex=\"-1\" aria-selected=\"false\" data-state=\"unchecked\" aria-labelledby=\"radix-«r1n»\" data-radix-collection-item=\"\" class=\"relative flex w-full cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50\">…</div> aka getByRole('option', { name: 'Inactive' })\n\nCall log:\n\u001b[2m  - waiting for locator('[role=\"option\"]:has-text(\"Active\")') to be visible\u001b[22m\n\n    at CommonUtils.waitForElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:15:19)\n    at CommonUtils.clickElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:24:36)\n    at UsersManagementPage.createDriver (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\pages\\users_management_Page.ts:57:9)\n    at C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\usersManagement.spec.ts:26:5",
+                        "location": {
+                          "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts",
+                          "column": 19,
+                          "line": 15
+                        },
+                        "snippet": "\u001b[90m   at \u001b[39m..\\src\\utils\\common-utils.ts:15\n\n\u001b[0m \u001b[90m 13 |\u001b[39m     \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mlogger\u001b[33m.\u001b[39mlogElementInteraction(\u001b[32m'waitForElement'\u001b[39m\u001b[33m,\u001b[39m selector)\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m     \u001b[36mconst\u001b[39m element \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(selector)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m element\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m\u001b[33m,\u001b[39m timeout })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m     \u001b[36mreturn\u001b[39m element\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   }\n \u001b[90m 18 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts",
+                            "column": 19,
+                            "line": 15
+                          },
+                          "message": "Error: locator.waitFor: Error: strict mode violation: locator('[role=\"option\"]:has-text(\"Active\")') resolved to 2 elements:\n    1) <div role=\"option\" tabindex=\"-1\" aria-selected=\"false\" data-state=\"unchecked\" aria-labelledby=\"radix-«r1m»\" data-radix-collection-item=\"\" class=\"relative flex w-full cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50\">…</div> aka getByRole('option', { name: 'Active', exact: true })\n    2) <div role=\"option\" tabindex=\"-1\" aria-selected=\"false\" data-state=\"unchecked\" aria-labelledby=\"radix-«r1n»\" data-radix-collection-item=\"\" class=\"relative flex w-full cursor-default select-none items-center rounded-sm py-1.5 pl-8 pr-2 text-sm outline-none focus:bg-accent focus:text-accent-foreground data-[disabled]:pointer-events-none data-[disabled]:opacity-50\">…</div> aka getByRole('option', { name: 'Inactive' })\n\nCall log:\n\u001b[2m  - waiting for locator('[role=\"option\"]:has-text(\"Active\")') to be visible\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\src\\utils\\common-utils.ts:15\n\n\u001b[0m \u001b[90m 13 |\u001b[39m     \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mlogger\u001b[33m.\u001b[39mlogElementInteraction(\u001b[32m'waitForElement'\u001b[39m\u001b[33m,\u001b[39m selector)\u001b[33m;\u001b[39m\n \u001b[90m 14 |\u001b[39m     \u001b[36mconst\u001b[39m element \u001b[33m=\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mlocator(selector)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 15 |\u001b[39m     \u001b[36mawait\u001b[39m element\u001b[33m.\u001b[39mwaitFor({ state\u001b[33m:\u001b[39m \u001b[32m'visible'\u001b[39m\u001b[33m,\u001b[39m timeout })\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 16 |\u001b[39m     \u001b[36mreturn\u001b[39m element\u001b[33m;\u001b[39m\n \u001b[90m 17 |\u001b[39m   }\n \u001b[90m 18 |\u001b[39m\u001b[0m\n\u001b[2m    at CommonUtils.waitForElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:15:19)\u001b[22m\n\u001b[2m    at CommonUtils.clickElement (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts:24:36)\u001b[22m\n\u001b[2m    at UsersManagementPage.createDriver (C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\pages\\users_management_Page.ts:57:9)\u001b[22m\n\u001b[2m    at C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\tests\\usersManagement.spec.ts:26:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [
+                        {
+                          "text": "15:59:26 [\u001b[32minfo\u001b[39m] [CommonUtils]: STEP: Navigating to: https://staging.gisfrontend.outscalers.com/login \r\n"
+                        },
+                        {
+                          "text": "15:59:28 [\u001b[32minfo\u001b[39m] [CommonUtils]: STEP: Waiting for page to load \r\n"
+                        },
+                        {
+                          "text": "15:59:31 [\u001b[33mwarn\u001b[39m] [CommonUtils]: Click attempt 1 failed, retrying... {\n  \"selector\": \"[role=\\\"option\\\"]:has-text(\\\"Active\\\")\",\n  \"error\": {\n    \"name\": \"Error\"\n  }\n}\r\n"
+                        },
+                        {
+                          "text": "15:59:32 [\u001b[33mwarn\u001b[39m] [CommonUtils]: Click attempt 2 failed, retrying... {\n  \"selector\": \"[role=\\\"option\\\"]:has-text(\\\"Active\\\")\",\n  \"error\": {\n    \"name\": \"Error\"\n  }\n}\r\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2025-10-17T10:59:26.229Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\usersManagement-User-Management-Tests-should-add-a-Driver-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\usersManagement-User-Management-Tests-should-add-a-Driver-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\usersManagement-User-Management-Tests-should-add-a-Driver-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\reports\\current\\test-results\\usersManagement-User-Management-Tests-should-add-a-Driver-chromium-retry1\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\LENOVO\\Desktop\\Berkenbusch Automation\\src\\utils\\common-utils.ts",
+                        "column": 19,
+                        "line": 15
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "d003b4c2619237a9a037-c0c86487421292e5cff6",
+              "file": "usersManagement.spec.ts",
+              "line": 24,
+              "column": 8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2025-10-17T10:59:14.784Z",
+    "duration": 21401.086,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}
